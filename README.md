@@ -26,7 +26,7 @@ rd = dVDS / dID    (with VGS kept constant)
 4. CIRCUIT DIAGRAM:
 
 A. Transfer Characteristics – Connect the MOSFET circuit in LTspice. VGS is varied while maintaining a constant VDS, and the corresponding ID is observed.
-<img width="960" height="1280" alt="image" src="https://github.com/user-attachments/assets/6b5a88b0-f40b-403a-897b-9d53cc7bc7c2" />
+<img width="1600" height="1046" alt="image" src="https://github.com/user-attachments/assets/2952b593-dcc7-4106-ae1f-cdfb668f82d4" />
 
 
 B. Drain Characteristics – Connect the MOSFET circuit in LTspice. VDS is varied for different constant values of VGS, and the corresponding ID is observed.
